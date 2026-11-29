@@ -213,6 +213,7 @@ Please see [CONTRIBUTING](https://github.com/vsouza/awesome-ios/blob/master/.git
 
 *Apple Guidelines and version notification libraries*
 
+- [ios-appstore-preflight](https://github.com/Tomsabay/ios-appstore-preflight) - Zero-dependency 50ms static preflight auditor & Agent Skill catching 12 common App Store rejection triggers (`PrivacyInfo.xcprivacy`, `Info.plist` usage strings, StoreKit restore, Account Deletion, localhost URLs, private APIs) before TestFlight/App Store upload.
 - [Apple Review Guidelines](https://developer.apple.com/app-store/review/#common-app-rejections) - Highlighted some of the most common issues that cause apps to get rejected.
 - [Free App Store Optimization Tool](https://www.mobileaction.co) - Lets you track your App Store visibility in terms of keywords and competitors.
 
