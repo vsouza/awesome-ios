@@ -1989,6 +1989,7 @@ Most of these are paid services, some have free tiers.
 - [Ease](https://github.com/roberthein/Ease) - Animate everything with Ease.
 - [Ease](https://github.com/roberthein/Ease) - Animate everything with Ease.
 - [EasyAnimation](https://github.com/icanzilb/EasyAnimation) - A Swift library to take the power of UIView.animateWithDuration() to a whole new level - layers, springs, chain-able animations, and mixing view/layer animations together.
+- [ExodeUI](https://github.com/exodeUI/exode-swift) - Swift runtime for the ExodeUI physics-driven animation engine, interactive mascots, and state-driven animated icons.
 - [fireworks](https://github.com/tomkowz/fireworks) - Fireworks effect for UIView
 - [fireworks](https://github.com/tomkowz/fireworks) - Fireworks effect for UIView
 - [FlightAnimator](https://github.com/AntonTheDev/FlightAnimator) - Advanced Natural Motion Animations, Simple Blocks Based Syntax.
