@@ -1434,6 +1434,7 @@ Most of these are paid services, some have free tiers.
 - [SwiftyStoreKit](https://github.com/bizz84/SwiftyStoreKit) - Lightweight In App Purchases Swift framework for iOS 8.0+ and macOS 9.0+
 - [TPInAppReceipt](https://github.com/tikhop/TPInAppReceipt) - Reading and Validating In App Store Receipt.
 
+- [RevenueDot](https://github.com/revenuedot/purchases-ios) - Open-source in-app purchase and subscription SDK and backend for iOS, macOS, tvOS, watchOS, and visionOS.
 **[back to top](#contributing-and-collaborating)**
 
 ## Permissions
