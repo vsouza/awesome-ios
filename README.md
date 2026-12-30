@@ -616,6 +616,7 @@ Please see [CONTRIBUTING](https://github.com/vsouza/awesome-ios/blob/master/.git
 - [AppCenter](https://appcenter.ms) - Continuously build, test, release, and monitor apps for every platform.
 - [Appcircle.io](https://appcircle.io) — An enterprise-grade mobile DevOps platform that automates the build, test, and publish store of mobile apps for faster, efficient release cycle
 - [AppLaunchpad](https://theapplaunchpad.com/) - Free App Store screenshot builder.
+- [app-store-screenshots](https://github.com/founden-bot/app-store-screenshots) - Local CLI, Fastlane plugin, GitHub Action, and MCP server that generates App Store screenshots (including iPhone 6.9" and April 2027 iPhone Duo) across 80 languages without ImageMagick.
 - [Bitrise](https://www.bitrise.io) - Mobile Continuous Integration & Delivery with dozens of integrations to build, test, deploy and collaborate.
 - [boarding](https://github.com/fastlane/boarding) - Instantly create a simple signup page for TestFlight beta testers.
 - [buddybuild](https://www.buddybuild.com/) - A mobile iteration platform - build, deploy, and collaborate.
